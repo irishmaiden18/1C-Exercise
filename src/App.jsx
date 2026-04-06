@@ -6,11 +6,11 @@ import Rain from "./components/Rain"
 function App() {
   
   let content
-  let cloudCover = true
+  const cloudCover = true
 
   const isRain = true
 
-  const isHot = false
+  const temperature = 61
 
   if (cloudCover) {
     content = <CloudCover />
@@ -23,7 +23,7 @@ function App() {
           {/* YOUR CODE HERE */}
           {content}
           {isRain && <Rain />}
-          {isHot ? <HotTemperature /> : <ColdTemperature />}
+          {temperature > 60 ? <HotTemperature /> : <ColdTemperature />}
         </div>
       </div>
     </>
@@ -31,6 +31,3 @@ function App() {
 }
 
 export default App
-
-
-//215
